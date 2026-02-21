@@ -8,7 +8,7 @@ export default function PlayersTab({ players, refreshData, playSound }) {
     e.preventDefault();
     if (!newPlayerName.trim()) return;
     playSound('success');
-    await fetch('http://localhost:8000/api/players', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: newPlayerName.trim() }) });
+    await fetch(`${import.meta.env.VITE_API_URL}/api/players`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: newPlayerName.trim() }) });
     setNewPlayerName(''); 
     refreshData();
   };
@@ -16,7 +16,7 @@ export default function PlayersTab({ players, refreshData, playSound }) {
   const handleDeletePlayer = async (playerName) => {
     if(window.confirm(`Czy na pewno usunąć gracza: ${playerName}?`)) {
       playSound('delete');
-      await fetch(`http://localhost:8000/api/players/${playerName}`, { method: 'DELETE' });
+      await fetch(`${import.meta.env.VITE_API_URL}/api/players/${playerName}`, { method: 'DELETE' });
       refreshData();
     }
   };

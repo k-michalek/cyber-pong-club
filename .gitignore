@@ -1,6 +1,5 @@
 # --- GENERAL ---
 .DS_Store
-.env
 .env.local
 .vscode/
 .idea/

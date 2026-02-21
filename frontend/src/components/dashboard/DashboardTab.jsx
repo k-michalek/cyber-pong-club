@@ -9,7 +9,7 @@ export default function DashboardTab({ data, history, refreshData, playSound }) 
 
   const handleSettleDebt = async (playerName) => {
     playSound('success');
-    await fetch(`http://localhost:8000/api/players/${playerName}/settle`, { method: 'POST' });
+    await fetch(`${import.meta.env.VITE_API_URL}/api/players/${playerName}/settle`, { method: 'POST' });
     refreshData();
   };
 

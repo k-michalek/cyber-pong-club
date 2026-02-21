@@ -50,9 +50,9 @@ function App() {
 
   const fetchData = async () => {
     try {
-      const resDash = await fetch('http://localhost:8000/api/dashboard');
+      const resDash = await fetch(`${import.meta.env.VITE_API_URL}/api/dashboard`);
       setDashboardData(await resDash.json());
-      const resHist = await fetch('http://localhost:8000/api/history');
+      const resHist = await fetch(`${import.meta.env.VITE_API_URL}/api/history`);
       const histJson = await resHist.json();
       setHistoryData(histJson.history || []);
     } catch (err) { console.error("Błąd pobierania danych:", err); }

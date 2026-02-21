@@ -15,7 +15,7 @@ export default function AdminTab({ players, refreshData, setActiveTab, playSound
   const handleSaveSession = async (e) => {
     e.preventDefault();
     playSound('success');
-    await fetch('http://localhost:8000/api/sessions', {
+    await fetch(`${import.meta.env.VITE_API_URL}/api/sessions`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ date_played: datePlayed, total_cost: parseFloat(totalCost), present_players: presentPlayers, multisport_players: multisportPlayers })
