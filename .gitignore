@@ -1,0 +1,33 @@
+# --- GENERAL ---
+.DS_Store
+.env
+.env.local
+.vscode/
+.idea/
+
+# --- FRONTEND (React/Vite) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.eslintcache
+
+# --- BACKEND (Python / uv) ---
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.venv/
+backend/.uv/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.pytest_cache/
+backend/.coverage
+backend/.python-version
+
+# --- DB & BACKUPS ---
+backend/dashboard.db
+backend/test_dashboard.db
+backend/backups/
