@@ -14,6 +14,9 @@ A modern, Full-Stack application originally designed to manage a local table ten
 * **Attendance & Ranking System:** Dynamically calculates attendance percentages and assigns titles (from *Ghost* 👻 to *Legend* 🏆).
 * **Retro Audio Engine:** Built-in mini-synthesizer using the Web Audio API for classic 8-bit sound effects.
 
+https://github.com/user-attachments/assets/1aa26bd5-006e-435c-b734-ffde3ad0e164
+
+
 ## 🛠️ Tech Stack
 * **Frontend:** `React 18`, `Vite`, `Tailwind CSS`, `Lucide React`
 * **Backend:** `Python 3.10+`, `FastAPI`, `SQLite3`
