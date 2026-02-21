@@ -80,6 +80,13 @@ class PlayerCreate(BaseModel):
 
 # ENDPOINTS
 
+@app.get("/")
+def read_root() -> dict[str, str]:
+    """Root endpoint to check if the API is running."""
+    return {
+        "message": "🏓 Cyber Pong API is running! Go to /docs for the documentation."
+    }
+
 
 @app.get("/api/dashboard")
 def get_dashboard_data() -> dict[str, Any]:
